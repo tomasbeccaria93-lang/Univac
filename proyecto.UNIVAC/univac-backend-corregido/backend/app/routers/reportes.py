@@ -2013,7 +2013,7 @@ def ventas_insumos(
             MAX(r.nombre) AS rub,
             MAX(c.fecha_movimiento) AS fecha_movimiento,
             {precio_costo},
-            sum(c.cantidad) AS cant,
+            sum(-c.cantidad) AS cant,
             MAX(ROUND(IF(v.total_en_dolares>1, c.precio/v.total_en_dolares, c.precio)*(100-c.bonificacion)/100,2)) AS precio,
             MAX(c.bonificacion) AS bonificacion,
             MAX(IF(v.total_en_dolares>1, c.precio_real/v.total_en_dolares, c.precio_real)) AS precio_real,
