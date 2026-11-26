@@ -14,7 +14,7 @@ if (!API_URL) {
 
 const api = axios.create({
   baseURL: API_URL,
-  timeout: 30000,
+  timeout: 180000,
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json'
